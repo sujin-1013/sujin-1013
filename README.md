@@ -2,6 +2,7 @@
 <p align="center"><b>Efficient AI</b> &middot; <b>Industrial Anomaly Detection</b> &middot; <b>Document VLM</b></p>
 
 <p align="center">
+  <a href="https://scholar.google.com/citations?user=eyleDh4AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://doi.org/10.3390/s0004749467"><img src="https://img.shields.io/badge/Sensors-2027-1F6FB2?style=flat" alt="Sensors paper" /></a>
   <a href="https://doi.org/10.1109/ACCESS.2023.3339793"><img src="https://img.shields.io/badge/IEEE%20Access-2023-00629B?style=flat" alt="IEEE Access paper" /></a>
   <a href="https://openreview.net/forum?id=7uERGq4rDc"><img src="https://img.shields.io/badge/ICLR%202026-Workshop-F05032?style=flat" alt="ICLR 2026 Workshop" /></a>
@@ -46,5 +47,6 @@
 
 <p align="center">
   <a href="mailto:popo2419@naver.com"><img src="https://img.shields.io/badge/Email-popo2419%40naver.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://scholar.google.com/citations?user=eyleDh4AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://github.com/sujin-1013?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos" /></a>
 </p>
